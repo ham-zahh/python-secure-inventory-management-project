@@ -1,5 +1,5 @@
 # python-secure-inventory-management-project
-This is an inventory management system built in python using a SQLite database to keep a users, orders, and inventory table. Users sign into accounts, make or review orders, and replenish inventory. Please refer to the README for an update on the roadmap.
+This is an inventory management system built in python using a SQLite database to keep a users, orders, and inventory table. Users sign into accounts, make or review orders, and replenish inventory.
 
 ## Features
 
@@ -51,6 +51,7 @@ python main.py
 - Add user-specific order history and admin roles
 - Add item prices and purchase totals
 - Add persistent account lockout/rate limiting
+- Last, but not least a front-end for users
 
 ## Author
 
