@@ -1,3 +1,9 @@
+git init
+git add main.py README.md .gitignore
+git commit -m "Add Wildberries Farms inventory MVP"
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/wildberries-farms-mvp.git
+git push -u origin main
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
